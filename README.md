@@ -66,3 +66,52 @@ La organización de las capas y sus precauciones está documentada en
 El enriquecimiento de ramas y la lista de fuentes pendientes está documentado en
 [`docs/enriquecimiento_ramas_insercion_2024.md`](docs/enriquecimiento_ramas_insercion_2024.md).
 Para detenerla, pulsa `Ctrl+C`.
+
+## Modelo predictivo simple (entrega final)
+
+`python scripts/modelo_cotizacion.py` ajusta regresiones lineales con **un punto por
+campo U-Ranking** (57 campos del subconjunto SCRUM-45) y las valida con *leave-one-out*:
+
+| Modelo | R² | Error medio LOO |
+|---|---:|---:|
+| M0 · media | 0,00 | 3.720 € |
+| M1 · nota | 0,13 | 3.594 € |
+| M2 · rama | 0,39 | 2.881 € |
+| M3 · nota + rama | 0,49 | 2.590 € |
+
+Lectura: la nota de corte tiene una asociación positiva pero débil con la base de
+cotización (≈ +650 €/punto, controlando la rama). La rama de conocimiento explica más
+diferencias. La app muestra la dispersión, la comparación y un simulador del modelo M3.
+Es un modelo exploratorio, no causal, y no predice el salario de una persona.
+
+Las ramas se corrigieron en dic. 2026 (`BRANCH_OVERRIDES` en
+`generar_enriquecimiento_ramas_insercion_2024.py`): Física y Matemáticas figuraban como
+Ingeniería, y Magisterio, Pedagogía o Periodismo como Artes y Humanidades.
+
+## Predicción de notas de corte 2027
+
+`python scripts/prediccion_notas_2027.py` usa solo las 40 series **contrastadas**. Las series
+originales no se usan porque presentan pasos idénticos entre años (−0,05 en 75 de 109 filas de
+2024 a 2025; +0,15 en 50 de 2025 a 2026), un patrón que no es propio de datos reales.
+
+El *backtest* (predecir 2025 y 2026 con los años anteriores) compara último valor, media de 3 años,
+tendencia lineal y tendencia amortiguada. Gana **el último valor** (MAE 2026 = 0,47 puntos): ninguna
+tendencia lo mejora. La app calcula P(entrar) con un error normal de σ = RMSE de 2026 (0,87).
+
+## Salidas profesionales (INE EILU-2019)
+
+`python scripts/preparar_salidas_profesionales.py` procesa seis tablas por titulación de la
+[Encuesta de Inserción Laboral de Titulados Universitarios 2019](https://ine.es/jaxi/Tabla.htm?L=0&tpx=38217),
+guardadas en `data/raw/ine_eilu_2019/` (IDs 38191, 38217, 38224, 38231, 38245, 38268): empleo y paro,
+ocupación, sector, nivel de formación requerido, sueldo neto y tiempo hasta el primer empleo.
+Se enlazan con 105 de los 111 campos U-Ranking (86 por nombre exacto, 19 agrupados por el INE).
+Cohorte 2013-14 y ámbito España: es contexto, no la misma población que U-Ranking.
+
+Orden de regeneración:
+`generar_enriquecimiento_ramas_insercion_2024.py` → `scrum45_atipicos.py` → `modelo_cotizacion.py`
+→ `prediccion_notas_2027.py` → `preparar_salidas_profesionales.py` → `python app.py`.
+
+> **Obsoleto:** `cruce_notas_salarios.py`, `analizar_correlacion_notas_salarios.py` y sus
+> salidas (`cruce_notas_*`, `correlaciones_notas_salarios_2024.csv`) usan
+> `mapeo_carreras_cno11_final.csv`, que asigna 31 grados al campo «Derecho». Esos
+> resultados no se usan. Se conservan por trazabilidad.

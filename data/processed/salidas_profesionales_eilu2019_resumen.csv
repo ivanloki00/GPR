@@ -1,0 +1,112 @@
+﻿campo_uranking;titulacion_eilu;tipo_equivalencia;tasa_empleo;tasa_paro;pct_sueldo_neto_2000_o_mas;pct_puesto_nivel_universitario;pct_primer_empleo_antes_6_meses;ocupacion_principal;pct_ocupacion_principal;sector_principal;pct_sector_principal
+Medicina;Medicina;EXACTA;95.0;2.1;79.1;99.0;15.4;Profesionales científicos e intelectuales;98.8;Actividades sanitarias y de servicios sociales;94.4
+Enfermería;Enfermería;EXACTA;92.7;3.5;21.8;97.1;71.5;Profesionales científicos e intelectuales;95.6;Actividades sanitarias y de servicios sociales;90.0
+Ingeniería de computadores;Ingeniería de computadores;EXACTA;96.0;2.2;40.2;89.6;85.2;Profesionales científicos e intelectuales;70.6;Información y comunicaciones;33.5
+Odontología;Odontología;EXACTA;96.4;3.2;51.8;99.8;76.5;Profesionales científicos e intelectuales;97.9;Actividades sanitarias y de servicios sociales;96.9
+Ingeniería de organización industrial;Ingeniería de organización industrial y Nanotecnología;AGRUPADA_EN_EILU;96.7;3.3;44.7;87.8;81.2;Profesionales científicos e intelectuales;49.8;Industria manufacturera;34.8
+Ingeniería civil;Ingeniería civil;EXACTA;90.3;5.3;40.3;84.0;60.0;Profesionales científicos e intelectuales;56.9;Construcción e ingeniería civil;40.1
+Ingeniería de telecomunicación;Ingeniería de telecomunicación;EXACTA;97.1;1.6;46.3;85.0;73.4;Profesionales científicos e intelectuales;65.0;Actividades profesionales, científicas y técnicas;33.6
+Farmacia;Farmacia;EXACTA;92.9;3.0;26.4;96.7;68.5;Profesionales científicos e intelectuales;80.3;Actividades sanitarias y de servicios sociales;44.3
+Ingeniería eléctrica;Ingeniería eléctrica;EXACTA;93.5;4.5;41.5;88.8;68.5;Profesionales científicos e intelectuales;58.8;Actividades profesionales, científicas y técnicas;19.4
+Ingeniería de la energía;Ingeniería de la energía;EXACTA;93.2;5.3;39.0;95.0;49.3;Profesionales científicos e intelectuales;59.5;Suministro de energía eléctrica, gas, vapor y aire acondicionado;32.5
+Ingeniería aeronáutica;Ingeniería aeronáutica;EXACTA;96.6;1.6;58.6;96.4;60.9;Profesionales científicos e intelectuales;78.4;Actividades profesionales, científicas y técnicas;40.3
+Ingeniería electrónica industrial y automática;Ingeniería electrónica industrial y automática;EXACTA;91.4;3.7;43.0;88.1;74.1;Profesionales científicos e intelectuales;62.6;Industria manufacturera;28.3
+Ingeniería en electrónica;Ingeniería en electrónica;EXACTA;97.5;0.9;36.7;76.6;73.3;Profesionales científicos e intelectuales;60.9;Información y comunicaciones;34.8
+Ingeniería de minas y energía;Ingeniería de minas y energía;EXACTA;87.0;8.2;41.7;87.0;63.6;Profesionales científicos e intelectuales;49.2;Industria manufacturera;21.6
+Desarrollo de software y de aplicaciones;Desarrollo de software y de aplicaciones e Ingeniería multimedia;AGRUPADA_EN_EILU;97.4;2.6;51.0;90.1;80.8;Profesionales científicos e intelectuales;67.8;Información y comunicaciones;35.5
+Matemáticas;Matemáticas;EXACTA;88.9;3.7;31.2;89.8;48.1;Profesionales científicos e intelectuales;77.5;Educación;42.8
+Ingeniería en tecnologías industriales;Ingeniería en tecnologías industriales;EXACTA;94.4;2.6;48.2;92.2;70.8;Profesionales científicos e intelectuales;68.8;Industria manufacturera;32.9
+Informática;Informática;EXACTA;96.3;2.3;44.9;83.8;84.0;Profesionales científicos e intelectuales;64.5;Información y comunicaciones;29.5
+Óptica y optometría;Óptica y optometría;EXACTA;91.6;5.4;14.4;93.9;89.8;Profesionales científicos e intelectuales;79.0;Actividades sanitarias y de servicios sociales;46.6
+Ingeniería mecánica;Ingeniería mecánica;EXACTA;92.5;5.6;36.0;87.0;68.7;Profesionales científicos e intelectuales;60.0;Industria manufacturera;35.3
+Ingeniería geomática, topografía y cartografía;Ingeniería geomática, topografía y cartografía;EXACTA;79.2;14.1;24.5;73.5;64.8;Profesionales científicos e intelectuales;58.5;Construcción e ingeniería civil;22.6
+Lenguas clásicas;Lenguas clásicas;EXACTA;81.2;8.0;3.8;72.6;32.1;Profesionales científicos e intelectuales;69.1;Educación;64.2
+Ingeniería de sonido e imagen;Ingeniería de sonido e imagen;EXACTA;86.3;11.2;27.1;86.7;68.5;Profesionales científicos e intelectuales;57.0;Actividades profesionales, científicas y técnicas;30.8
+Ingeniería biomédica y de la salud;Ingeniería biomédica y de la salud;EXACTA;90.1;1.8;52.5;96.9;39.0;Profesionales científicos e intelectuales;71.1;Actividades profesionales, científicas y técnicas;34.0
+Ingeniería forestal y montes;Ingeniería forestal y montes;EXACTA;88.8;6.4;17.4;70.0;65.4;Profesionales científicos e intelectuales;45.4;Agricultura, ganadería, silvicultura y pesca;23.9
+Diseño y administración de bases de datos y redes;;SIN_EQUIVALENCIA;;;;;;;;;
+Ingeniería naval y oceánica;Ingeniería naval y oceánica;EXACTA;92.2;5.0;53.7;85.2;67.3;Profesionales científicos e intelectuales;44.3;Actividades profesionales, científicas y técnicas;20.9
+Ingeniería medioambiental;Ingeniería química industrial e Ingeniería medioambiental;AGRUPADA_EN_EILU;93.3;2.8;23.5;85.6;65.3;Profesionales científicos e intelectuales;60.2;Industria manufacturera;34.9
+Arquitectura técnica;Arquitectura técnica;EXACTA;89.8;6.2;18.8;77.7;62.8;Profesionales científicos e intelectuales;48.7;Construcción e ingeniería civil;44.9
+Física;Física;EXACTA;89.1;5.6;25.3;91.5;40.1;Profesionales científicos e intelectuales;82.3;Actividades profesionales, científicas y técnicas;37.1
+Ingeniería agrícola, agropecuaria y medio rural;Ingeniería agrícola, agropecuaria y medio rural;EXACTA;88.9;4.9;23.1;74.4;67.6;Profesionales científicos e intelectuales;40.5;Agricultura, ganadería, silvicultura y pesca;31.4
+Estadística;Estadística;EXACTA;92.7;4.2;21.2;72.4;72.1;Profesionales científicos e intelectuales;54.2;Actividades profesionales, científicas y técnicas;16.9
+Ingeniería química industrial;Ingeniería química industrial e Ingeniería medioambiental;AGRUPADA_EN_EILU;93.3;2.8;23.5;85.6;65.3;Profesionales científicos e intelectuales;60.2;Industria manufacturera;34.9
+Podología;Podología;EXACTA;96.9;1.0;20.3;94.5;79.8;Profesionales científicos e intelectuales;94.1;Actividades sanitarias y de servicios sociales;83.5
+Ingeniería agraria y agroalimentaria;Ingeniería agraria y agroalimentaria;EXACTA;91.4;5.1;23.1;80.9;67.5;Profesionales científicos e intelectuales;40.5;Agricultura, ganadería, silvicultura y pesca;27.4
+Veterinaria;Veterinaria;EXACTA;88.1;5.9;20.8;92.8;57.2;Profesionales científicos e intelectuales;80.6;Actividades profesionales, científicas y técnicas;59.0
+Fisioterapia;Fisioterapia;EXACTA;91.4;5.9;10.6;94.8;81.8;Profesionales científicos e intelectuales;94.5;Actividades sanitarias y de servicios sociales;83.0
+Otras informática;;SIN_EQUIVALENCIA;;;;;;;;;
+Educación primaria;Educación primaria;EXACTA;83.5;10.9;8.1;83.4;65.1;Profesionales científicos e intelectuales;82.1;Educación;76.8
+Servicios de transporte aéreo;Servicio de transporte terrestre y Servicio de transporte aéreo;AGRUPADA_EN_EILU;91.8;0.0;46.9;76.2;66.4;Técnicos de apoyo;35.7;Transporte, almacenamiento;47.2
+Ingeniería de materiales;Ingeniería de materiales e Ingeniería textil;AGRUPADA_EN_EILU;88.1;8.5;29.0;88.7;60.8;Profesionales científicos e intelectuales;67.1;Actividades profesionales, científicas y técnicas;20.3
+Ingeniería multimedia;Desarrollo de software y de aplicaciones e Ingeniería multimedia;AGRUPADA_EN_EILU;97.4;2.6;51.0;90.1;80.8;Profesionales científicos e intelectuales;67.8;Información y comunicaciones;35.5
+Logopedia;Logopedia;EXACTA;86.3;8.3;5.9;83.1;57.7;Profesionales científicos e intelectuales;77.6;Actividades sanitarias y de servicios sociales;52.7
+Biomedicina;Biomedicina;EXACTA;92.9;3.7;29.1;97.7;38.7;Profesionales científicos e intelectuales;74.0;Actividades profesionales, científicas y técnicas;52.6
+Náutica y transporte marítimo;Náutica y transporte marítimo;EXACTA;87.9;7.5;59.8;78.4;62.0;Técnicos de apoyo;52.4;Transporte, almacenamiento;39.8
+Lenguas y dialectos españoles;Lenguas y dialectos españoles;EXACTA;79.8;11.6;15.3;83.8;52.4;Profesionales científicos e intelectuales;81.5;Educación;67.8
+Biotecnología;Biotecnología;EXACTA;86.8;8.0;15.4;92.3;18.3;Profesionales científicos e intelectuales;67.6;Actividades profesionales, científicas y técnicas;48.2
+Arquitectura;Arquitectura y Urbanismo y paisajismo;AGRUPADA_EN_EILU;90.8;6.1;34.6;92.5;58.0;Profesionales científicos e intelectuales;76.5;Construcción e ingeniería civil;48.5
+Terapia ocupacional;Terapia ocupacional;EXACTA;88.8;8.7;2.3;78.8;61.9;Profesionales científicos e intelectuales;74.9;Actividades sanitarias y de servicios sociales;62.0
+Bioquímica;Bioquímica;EXACTA;77.7;16.5;8.9;84.5;22.6;Profesionales científicos e intelectuales;68.9;Actividades profesionales, científicas y técnicas;38.0
+Ingeniería en diseño industrial y desarrollo del producto;Ingeniería en diseño industrial y desarrollo del producto;EXACTA;86.2;8.4;28.7;77.5;57.7;Profesionales científicos e intelectuales;60.0;Industria manufacturera;25.2
+Geología;Geología;EXACTA;82.0;12.7;15.3;70.9;43.2;Profesionales científicos e intelectuales;51.4;Actividades profesionales, científicas y técnicas;26.7
+Nanotecnología;Ingeniería de organización industrial y Nanotecnología;AGRUPADA_EN_EILU;96.7;3.3;44.7;87.8;81.2;Profesionales científicos e intelectuales;49.8;Industria manufacturera;34.8
+Química;Química;EXACTA;83.1;11.3;13.8;77.2;39.7;Profesionales científicos e intelectuales;52.5;Educación;29.4
+Psicología;Psicología;EXACTA;82.7;10.3;12.4;76.3;52.2;Profesionales científicos e intelectuales;65.7;Actividades sanitarias y de servicios sociales;43.5
+Trabajo social;Trabajo social;EXACTA;86.2;7.2;7.7;72.9;67.5;Profesionales científicos e intelectuales;60.5;Actividades sanitarias y de servicios sociales;46.8
+Educación social;Educación social;EXACTA;87.7;8.3;4.4;75.5;62.1;Profesionales científicos e intelectuales;64.0;Actividades sanitarias y de servicios sociales;38.9
+Ingeniería alimentaria;Ciencia y tecnología de los alimentos e Ingeniería alimentaria;AGRUPADA_EN_EILU;91.0;5.5;17.7;83.1;55.6;Técnicos de apoyo;54.9;Industria manufacturera;28.8
+Desarrollo de videojuegos;Desarrollo de software y de aplicaciones e Ingeniería multimedia;AGRUPADA_EN_EILU;97.4;2.6;51.0;90.1;80.8;Profesionales científicos e intelectuales;67.8;Información y comunicaciones;35.5
+Nutrición humana y dietética;Nutrición humana y dietética;EXACTA;91.0;2.4;10.4;82.9;63.7;Profesionales científicos e intelectuales;58.6;Actividades sanitarias y de servicios sociales;41.6
+Música;Música y Artes escénicas;AGRUPADA_EN_EILU;83.2;9.9;19.4;86.1;68.9;Profesionales científicos e intelectuales;85.5;Educación;70.4
+Lengua inglesa;Lengua inglesa;EXACTA;82.5;10.9;8.6;81.2;58.8;Profesionales científicos e intelectuales;66.2;Educación;59.1
+Biología;Biología;EXACTA;80.7;13.0;10.7;72.1;32.5;Profesionales científicos e intelectuales;52.7;Actividades profesionales, científicas y técnicas;26.1
+Derecho;Derecho;EXACTA;78.7;8.4;30.5;82.0;54.7;Profesionales científicos e intelectuales;59.5;Actividades profesionales, científicas y técnicas;34.4
+Ciencias del mar;Ciencias del mar;EXACTA;77.7;15.4;10.3;63.1;40.0;Profesionales científicos e intelectuales;46.6;Educación;20.6
+Filosofía;Filosofía;EXACTA;63.8;18.4;13.8;64.7;46.5;Profesionales científicos e intelectuales;60.4;Educación;51.4
+Economía;Economía;EXACTA;87.8;6.0;25.6;71.5;59.8;Profesionales científicos e intelectuales;38.8;Actividades financieras y de seguros;19.0
+Otras ciencias sociales y jurídicas;;SIN_EQUIVALENCIA;;;;;;;;;
+Administración y empresa;Administración y empresa;EXACTA;88.5;6.3;26.7;74.4;70.0;Profesionales científicos e intelectuales;35.2;Actividades profesionales, científicas y técnicas;18.0
+Ciencias ambientales;Ciencias ambientales;EXACTA;85.7;8.7;9.9;70.4;49.9;Profesionales científicos e intelectuales;39.0;Educación;20.6
+Humanidades;Humanidades;EXACTA;78.2;13.3;11.6;61.2;50.2;Profesionales científicos e intelectuales;49.7;Educación;35.6
+Gestión y administración pública;Gestión y administración pública;EXACTA;84.0;12.0;6.6;41.1;59.9;Administrativos y oficina;34.4;Administración Pública y defensa Seguridad Social obligatoria;27.1
+Información y documentación;Información y documentación;EXACTA;82.8;14.1;8.3;64.7;64.6;Profesionales científicos e intelectuales;39.0;Administración Pública y defensa Seguridad Social obligatoria;23.5
+Educación infantil;Educación infantil;EXACTA;78.9;14.9;4.9;69.0;63.1;Profesionales científicos e intelectuales;72.0;Educación;68.6
+Relaciones internacionales;Relaciones internacionales;EXACTA;82.7;11.2;30.7;81.9;38.7;Profesionales científicos e intelectuales;41.9;Actividades administrativas y servicios auxiliares;17.2
+Pedagogía;Pedagogía;EXACTA;81.9;11.1;8.9;75.8;67.3;Profesionales científicos e intelectuales;70.5;Educación;64.3
+Traducción e interpretación;Traducción e interpretación;EXACTA;85.8;11.4;15.3;82.2;52.0;Profesionales científicos e intelectuales;64.1;Educación;35.3
+Enología;Enología;EXACTA;93.4;6.6;21.4;83.1;75.7;Profesionales científicos e intelectuales;62.1;Agricultura, ganadería, silvicultura y pesca;30.8
+Lenguas modernas y aplicadas;Lenguas modernas y aplicadas;EXACTA;75.1;16.7;24.3;68.3;40.4;Profesionales científicos e intelectuales;53.8;Educación;47.7
+Política y gestión pública;Política y gestión pública;EXACTA;84.3;7.5;29.9;76.7;63.8;Profesionales científicos e intelectuales;44.8;Administración Pública y defensa Seguridad Social obligatoria;25.9
+Geografía y ordenación del territorio;Geografía y ordenación del territorio;EXACTA;78.4;13.2;7.1;64.2;45.7;Profesionales científicos e intelectuales;42.8;Educación;24.1
+Ciencia y tecnología de los alimentos;Ciencia y tecnología de los alimentos e Ingeniería alimentaria;AGRUPADA_EN_EILU;91.0;5.5;17.7;83.1;55.6;Técnicos de apoyo;54.9;Industria manufacturera;28.8
+Comunicación;Comunicación;EXACTA;81.5;15.7;23.8;69.2;78.2;Profesionales científicos e intelectuales;42.0;Actividades profesionales, científicas y técnicas;18.4
+Protección de la propiedad y las personas;;SIN_EQUIVALENCIA;;;;;;;;;
+Arqueología;Arqueología;EXACTA;77.0;13.3;0.0;69.8;47.1;Profesionales científicos e intelectuales;52.8;Educación;29.5
+Sociología;Sociología e Igualdad de género;AGRUPADA_EN_EILU;84.5;7.4;18.1;66.0;66.2;Profesionales científicos e intelectuales;38.7;Actividades profesionales, científicas y técnicas;27.7
+Marketing;Marketing;EXACTA;86.3;6.9;29.5;82.6;71.4;Profesionales científicos e intelectuales;37.4;Comercio al por mayor y al por menor reparación de vehículos de motor y motocicletas;17.9
+Geografía;Geografía;EXACTA;84.6;5.7;14.4;40.8;63.4;Profesionales científicos e intelectuales;29.0;Actividades profesionales, científicas y técnicas;24.0
+Periodismo;Periodismo;EXACTA;87.0;11.0;12.8;76.6;57.3;Profesionales científicos e intelectuales;55.1;Actividades profesionales, científicas y técnicas;17.3
+Actividad física y del deporte;Actividad física y del deporte;EXACTA;86.6;6.4;8.0;67.9;69.2;Profesionales científicos e intelectuales;37.0;Educación;31.1
+Antropología social y cultural;Antropología social y cultural y Estudios y gestión de la cultura;AGRUPADA_EN_EILU;86.1;4.1;21.2;89.1;71.3;Profesionales científicos e intelectuales;82.0;Educación;29.1
+Servicio de transporte terrestre;Servicio de transporte terrestre y Servicio de transporte aéreo;AGRUPADA_EN_EILU;91.8;0.0;46.9;76.2;66.4;Técnicos de apoyo;35.7;Transporte, almacenamiento;47.2
+Historia;Historia;EXACTA;71.5;16.7;14.0;55.3;47.5;Profesionales científicos e intelectuales;51.6;Educación;33.0
+Literatura;Literatura;EXACTA;68.5;17.3;11.6;81.8;65.2;Profesionales científicos e intelectuales;78.8;Educación;50.5
+Finanzas y contabilidad;Finanzas y contabilidad;EXACTA;79.3;13.5;6.1;68.3;64.6;Administrativos y oficina;54.8;Actividades administrativas y servicios auxiliares;19.2
+Diseño;Diseño;EXACTA;86.1;9.2;11.7;67.7;58.3;Profesionales científicos e intelectuales;44.7;Actividades profesionales, científicas y técnicas;21.4
+Relaciones laborales y recursos humanos;Ciencias del trabajo;AGRUPADA_EN_EILU;78.8;12.7;17.2;66.7;72.5;Profesionales científicos e intelectuales;31.7;Actividades administrativas y servicios auxiliares;19.7
+Otras lenguas extranjeras;Otras lenguas extranjeras;EXACTA;77.6;8.6;10.7;68.3;62.7;Profesionales científicos e intelectuales;67.4;Educación;52.5
+Publicidad y relaciones públicas;Publicidad y relaciones públicas;EXACTA;87.4;8.9;14.7;71.4;64.4;Profesionales científicos e intelectuales;50.3;Actividades profesionales, científicas y técnicas;31.6
+Gastronomía y artes culinarias;;SIN_EQUIVALENCIA;;;;;;;;;
+Audiovisual, imagen y multimedia;Audiovisual, imagen y multimedia;EXACTA;83.8;12.5;16.7;66.0;50.5;Profesionales científicos e intelectuales;46.6;Actividades artísticas, recreativas y de entrenimiento;24.7
+Conservación y restauración;Conservación y restauración;EXACTA;63.8;25.8;2.0;69.7;41.1;Profesionales científicos e intelectuales;69.1;Actividades artísticas, recreativas y de entrenimiento;33.6
+Comercio;Comercio;EXACTA;90.5;6.5;17.4;77.3;69.7;Profesionales científicos e intelectuales;34.2;Comercio al por mayor y al por menor reparación de vehículos de motor y motocicletas;32.6
+Historia del arte;Historia del arte;EXACTA;65.0;16.6;16.3;53.1;55.4;Profesionales científicos e intelectuales;35.6;Educación;21.0
+Bellas artes;Bellas artes;EXACTA;72.1;16.4;7.7;48.1;47.2;Profesionales científicos e intelectuales;43.0;Actividades artísticas, recreativas y de entrenimiento;24.3
+Protocolo y eventos;Protocolo y eventos;EXACTA;77.6;8.0;13.1;61.1;63.3;Técnicos de apoyo;34.9;Actividades administrativas y servicios auxiliares;24.9
+Criminología;Criminología;EXACTA;88.7;4.8;39.6;66.4;73.7;Profesionales científicos e intelectuales;38.5;Administración Pública y defensa Seguridad Social obligatoria;33.3
+Estudios y gestión de la cultura;Antropología social y cultural y Estudios y gestión de la cultura;AGRUPADA_EN_EILU;86.1;4.1;21.2;89.1;71.3;Profesionales científicos e intelectuales;82.0;Educación;29.1
+Artes escénicas;Música y Artes escénicas;AGRUPADA_EN_EILU;83.2;9.9;19.4;86.1;68.9;Profesionales científicos e intelectuales;85.5;Educación;70.4
+Turismo;Turismo;EXACTA;80.8;11.3;12.3;56.0;73.1;Administrativos y oficina;44.6;Actividades administrativas y servicios auxiliares;30.6
+Gestión hotelera;;SIN_EQUIVALENCIA;;;;;;;;;

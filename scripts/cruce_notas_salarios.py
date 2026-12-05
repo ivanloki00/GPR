@@ -1,4 +1,13 @@
-"""Construye un cruce exploratorio entre notas de corte y salarios U-Ranking 2024.
+"""OBSOLETO (dic. 2026): NO USAR PARA RESULTADOS.
+
+Este script depende de data/raw/mapeo_carreras_cno11_final.csv, que asigna 31
+grados no relacionados (Bellas Artes, Magisterio, Periodismo, Filosofía...) al
+campo «Derecho» y deja solo 5 cotizaciones distintas. La correlación resultante
+(r ≈ 0,41) no es válida. El análisis vigente usa el mapeo U-Ranking de SCRUM-45:
+scripts/scrum45_atipicos.py y scripts/modelo_cotizacion.py.
+Se conserva por trazabilidad.
+
+Construye un cruce exploratorio entre notas de corte y salarios U-Ranking 2024.
 
 La unidad de observación del cruce es un grado, universidad, campus y año de
 nota. El salario se incorpora como indicador del campo de estudio equivalente.

@@ -98,8 +98,30 @@ def plain(text):
     return "".join(char for char in normalized if not unicodedata.combining(char)).lower()
 
 
+# Correcciones (dic. 2026): grados que las palabras clave clasificaban mal
+# (p. ej. Física/Matemáticas como Ingeniería o Magisterio/Periodismo como Artes,
+# por caer en la rama por defecto). Rama según el título en el RUCT.
+BRANCH_OVERRIDES = {
+    "Física": "Ciencias",
+    "Matemáticas": "Ciencias",
+    "Doble Grado Física + Matemáticas": "Ciencias",
+    "Ciencias de la Actividad Física y del Deporte": "Ciencias Sociales y Jurídicas",
+    "Magisterio en Educación Infantil": "Ciencias Sociales y Jurídicas",
+    "Magisterio en Educación Primaria": "Ciencias Sociales y Jurídicas",
+    "Pedagogía": "Ciencias Sociales y Jurídicas",
+    "Periodismo": "Ciencias Sociales y Jurídicas",
+    "Comunicación Audiovisual": "Ciencias Sociales y Jurídicas",
+    "International Business": "Ciencias Sociales y Jurídicas",
+    "Geografía y Medio Ambiente": "Ciencias Sociales y Jurídicas",
+    "Tecnologías Interactivas": "Ingeniería y Arquitectura",
+    "Ingeniería Biomédica": "Ingeniería y Arquitectura",
+}
+
+
 def classify_branch(degree):
     """Assign one SIIU branch using the degree name; mixed degrees use a stable priority."""
+    if degree in BRANCH_OVERRIDES:
+        return BRANCH_OVERRIDES[degree]
     value = plain(degree)
     if any(term in value for term in ("medicina", "enfermeria", "farmacia", "fisioterapia", "odontologia", "podologia", "psicologia", "nutricion", "optica", "biomedica")):
         return "Ciencias de la Salud"

@@ -1,0 +1,15 @@
+﻿modelo;termino;coeficiente
+M0;intercepto;31258.84
+M1;intercepto;23800.95
+M1;nota;752.35
+M2;intercepto;28904.0
+M2;rama: Ciencias;587.57
+M2;rama: Ciencias Sociales y Jurídicas;6.47
+M2;rama: Ciencias de la Salud;3026.7
+M2;rama: Ingeniería y Arquitectura;6233.5
+M3;intercepto;21742.99
+M3;nota;876.35
+M3;rama: Ciencias;-2088.42
+M3;rama: Ciencias Sociales y Jurídicas;-794.39
+M3;rama: Ciencias de la Salud;-266.68
+M3;rama: Ingeniería y Arquitectura;4877.05

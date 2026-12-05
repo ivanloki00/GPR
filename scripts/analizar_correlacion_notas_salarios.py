@@ -1,4 +1,13 @@
-"""Evalúa Pearson y Spearman entre notas de corte y salarios de 2024.
+"""OBSOLETO (dic. 2026): NO USAR PARA RESULTADOS.
+
+Este script depende de data/raw/mapeo_carreras_cno11_final.csv, que asigna 31
+grados no relacionados (Bellas Artes, Magisterio, Periodismo, Filosofía...) al
+campo «Derecho» y deja solo 5 cotizaciones distintas. La correlación resultante
+(r ≈ 0,41) no es válida. El análisis vigente usa el mapeo U-Ranking de SCRUM-45:
+scripts/scrum45_atipicos.py y scripts/modelo_cotizacion.py.
+Se conserva por trazabilidad.
+
+Evalúa Pearson y Spearman entre notas de corte y salarios de 2024.
 
 El resultado principal usa un registro por grado, promediando sus notas cuando
 aparece en más de un campus o universidad. También se calcula una sensibilidad

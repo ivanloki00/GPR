@@ -14,7 +14,9 @@ La demo local reúne cuatro niveles de lectura para la presentación:
 - `data/processed/bases_cotizacion_unificadas_2021_2024_SIN_CRUCE.csv`: 40 registros de ámbitos amplios 2021–2024 y 111 campos detallados de 2024.
 - `data/processed/propuesta_mapeo_grado_a_campo_sin_salarios.csv`: correspondencias candidatas sin convertirlas en equivalencias definitivas.
 - `data/processed/SCRUM45_campos_subconjunto.csv`: subconjunto usado para el diagnóstico exploratorio y sensibilidad.
-- `data/processed/correlaciones_notas_salarios_2024.csv`: resultados descriptivos ya calculados por el proyecto.
+- `data/processed/SCRUM45_sensibilidad.csv`: correlaciones por campo, con y sin campos atípicos.
+- `data/processed/modelo_cotizacion_2024_*.csv`: modelo lineal simple (nota + rama) para la sección «Modelo simple» y el simulador.
+- Ya no se usa `correlaciones_notas_salarios_2024.csv`, porque procede de un mapeo erróneo (ver README).
 
 ## Precauciones para la exposición
 

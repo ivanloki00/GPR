@@ -1,0 +1,5 @@
+﻿metodo;n;mae;rmse;sesgo;mae_2025;mae_2026;rmse_2026;elegido
+ultimo;79;0.903;1.265;0.688;1.325;0.471;0.871;True
+tendencia;79;0.934;1.285;0.701;1.32;0.538;0.948;False
+amortiguada;79;0.947;1.294;0.611;1.329;0.554;0.94;False
+media3;79;1.157;1.393;1.09;1.32;0.99;1.235;False

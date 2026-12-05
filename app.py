@@ -28,8 +28,19 @@ def build_payload():
     coverage = read_csv("cobertura_notas_anio.csv", delimiter=",")
     mapping = read_csv("propuesta_mapeo_grado_a_campo_sin_salarios.csv")
     enrichment = read_csv("enriquecimiento_ramas_insercion_2024.csv")
-    exploratory = read_csv("SCRUM45_campos_subconjunto.csv")
-    correlation = read_csv("correlaciones_notas_salarios_2024.csv")
+    sensitivity = read_csv("SCRUM45_sensibilidad.csv")
+    model_summary = read_csv("modelo_cotizacion_2024_resumen.csv")
+    model_coefficients = read_csv("modelo_cotizacion_2024_coeficientes.csv")
+    model_fields = read_csv("modelo_cotizacion_2024_campos.csv")
+    forecast = read_csv("prediccion_notas_2027.csv")
+    backtest = read_csv("prediccion_notas_2027_backtest.csv")
+    careers_summary = read_csv("salidas_profesionales_eilu2019_resumen.csv")
+    careers_long = read_csv("salidas_profesionales_eilu2019_largo.csv")
+    salary_by_field = {
+        row["campo_estudio"]: number(row["valor_eur_anual"])
+        for row in salaries
+        if row["nivel_desglose"] == "campo_detallado"
+    }
     mapping_by_degree = {
         (row["Universidad"], row["Grado_original"], row["Campus"]): row
         for row in mapping
@@ -42,14 +53,6 @@ def build_payload():
         (row["Universidad"], row["Grado"], row["Campus"]): row
         for row in reference_notes
     }
-    university_offer = {"UPV": 5812, "UV": 9283}
-    university_rows = {}
-    degree_campus_counts = {}
-    for row in notes:
-        university_rows[row["Universidad"]] = university_rows.get(row["Universidad"], 0) + 1
-        key = (row["Universidad"], row["Grado"])
-        degree_campus_counts[key] = degree_campus_counts.get(key, 0) + 1
-
     note_rows = []
     for row in notes:
         years = {year: number(row[year]) for year in ("2022", "2023", "2024", "2025", "2026")}
@@ -67,15 +70,10 @@ def build_payload():
             or reference.get("Media_2022_2026")
         )
         average = verified_average if verified_average is not None else reference_average
-        university = row["Universidad"]
-        degree_key = (university, row["Grado"])
-        estimated_places = None
-        if university in university_offer and university_rows[university]:
-            estimated_places = (
-                university_offer[university]
-                * degree_campus_counts[degree_key]
-                / university_rows[university]
-            )
+        field = mapping_by_degree.get(
+            (row["Universidad"], row["Grado"], row["Campus"]),
+            {},
+        ).get("Campo_U_Ranking_candidato")
         note_rows.append(
             {
                 "university": row["Universidad"],
@@ -88,16 +86,13 @@ def build_payload():
                 "yearsWithData": int(row["Anos_con_dato"] or 0),
                 "status": row["Estado_revision"],
                 "source": row["Fuente_nota"],
-                "mapping": mapping_by_degree.get(
-                    (row["Universidad"], row["Grado"], row["Campus"]),
-                    {},
-                ).get("Campo_U_Ranking_candidato"),
+                "mapping": field,
+                "fieldSalary": salary_by_field.get(field),
                 "mappingStatus": mapping_by_degree.get(
                     (row["Universidad"], row["Grado"], row["Campus"]),
                     {},
                 ).get("Estado_mapeo"),
                 "branch": enriched.get("Rama_conocimiento"),
-                "offeredPlaces": estimated_places,
                 "affiliationRate": number(enriched.get("tasa_afiliacion_2024")),
                 "adequacyRate": number(enriched.get("tasa_adecuacion_2024")),
                 "firstYearCotization": number(enriched.get("cotizacion_anio1_eur")),
@@ -114,8 +109,57 @@ def build_payload():
         }
         for row in salaries
     ]
+    careers = {}
+    for row in careers_summary:
+        if not row["titulacion_eilu"]:
+            continue
+        careers[row["campo_uranking"]] = {
+            "eiluTitle": row["titulacion_eilu"],
+            "equivalence": row["tipo_equivalencia"],
+            "employment": number(row["tasa_empleo"]),
+            "unemployment": number(row["tasa_paro"]),
+            "highSalary": number(row["pct_sueldo_neto_2000_o_mas"]),
+            "universityLevel": number(row["pct_puesto_nivel_universitario"]),
+            "fastFirstJob": number(row["pct_primer_empleo_antes_6_meses"]),
+            "distributions": {},
+        }
+    for row in careers_long:
+        career = careers.get(row["campo_uranking"])
+        value = number(row["porcentaje"])
+        if career is None or value is None or row["dimension"] == "tasas":
+            continue
+        career["distributions"].setdefault(row["dimension"], []).append(
+            {"category": row["categoria"], "pct": value}
+        )
+    chosen = next(row for row in backtest if row["elegido"] == "True")
+
     return {
         "notes": note_rows,
+        "careers": careers,
+        "forecast": {
+            "method": chosen["metodo"],
+            "sigma": number(chosen["rmse_2026"]),
+            "maeLastYear": number(chosen["mae_2026"]),
+            "backtest": [
+                {"method": row["metodo"], "mae": number(row["mae"]), "mae2026": number(row["mae_2026"])}
+                for row in backtest
+            ],
+            "rows": [
+                {
+                    "university": row["Universidad"],
+                    "degree": row["Grado"],
+                    "campus": row["Campus"],
+                    "years": {year: number(row[year]) for year in ("2022", "2023", "2024", "2025", "2026")},
+                    "prediction": number(row["prediccion_2027"]),
+                    "low": number(row["intervalo80_inf"]),
+                    "high": number(row["intervalo80_sup"]),
+                    "field": row["Campo_U_Ranking_candidato"] or None,
+                    "branch": row["Rama_conocimiento"],
+                    "fieldSalary": salary_by_field.get(row["Campo_U_Ranking_candidato"]),
+                }
+                for row in forecast
+            ],
+        },
         "salaries": salary_rows,
         "coverage": [
             {
@@ -128,27 +172,48 @@ def build_payload():
             }
             for row in coverage
         ],
-        "exploratory": [
-            {
-                "field": row["campo_uranking_candidato"],
-                "note": number(row["nota_media_2024"]),
-                "degrees": row["grados"],
-                "salary": number(row["cotizacion_2024"]),
-                "influential": row["influyente"].lower() == "true",
-                "decision": row["decision"],
-            }
-            for row in exploratory
-        ],
         "correlation": [
             {
-                "unit": row["unidad_analisis"],
-                "observations": int(row["n_observaciones"]),
+                "unit": row["escenario"],
+                "observations": int(row["n_campos"]),
                 "pearson": number(row["pearson_r"]),
                 "spearman": number(row["spearman_rho"]),
                 "warning": row["advertencia"],
             }
-            for row in correlation
+            for row in sensitivity
         ],
+        "model": {
+            "summary": [
+                {
+                    "code": row["modelo"],
+                    "label": row["descripcion"],
+                    "n": int(row["n_campos"]),
+                    "r2": number(row["r2_ajuste"]),
+                    "mae": number(row["mae_loo_eur"]),
+                }
+                for row in model_summary
+            ],
+            "baseBranch": model_summary[0]["rama_referencia"],
+            "coefficients": [
+                {
+                    "model": row["modelo"],
+                    "term": row["termino"],
+                    "value": number(row["coeficiente"]),
+                }
+                for row in model_coefficients
+            ],
+            "fields": [
+                {
+                    "field": row["campo_uranking_candidato"],
+                    "branch": row["rama"],
+                    "note": number(row["nota_media_2024"]),
+                    "degrees": row["grados"],
+                    "salary": number(row["cotizacion_2024"]),
+                    "prediction": number(row["prediccion_loo_m3"]),
+                }
+                for row in model_fields
+            ],
+        },
         "sources": [
             {
                 "name": "Notas contrastadas",
@@ -161,16 +226,16 @@ def build_payload():
                 "url": "https://www.ciencia.gob.es/Ministerio/Estadisticas/SIIU/Afiliacion.html",
             },
             {
+                "name": "INE · EILU-2019",
+                "detail": "Empleo, ocupación, sector y sueldo por titulación · graduados 2013-14",
+                "url": "https://ine.es/jaxi/Tabla.htm?L=0&tpx=38217",
+            },
+            {
                 "name": "U-Ranking",
                 "detail": "111 campos · afiliación y adecuación · 2024 · España",
                 "url": "https://www.u-ranking.es/insercion-SUE",
             },
         ],
-        "universityOffer2024": {
-            "UPV": 5812,
-            "UV": 9283,
-            "source": "https://universitats.gva.es/documents/389338055/389340612/Informe+General+Preinscripci%C3%B3n+2024+Oficial.pdf/9c474b81-14de-667f-cad9-d321cb1d43a9",
-        },
     }
 
 

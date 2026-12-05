@@ -1,0 +1,5 @@
+﻿modelo;descripcion;n_campos;r2_ajuste;mae_loo_eur;rmse_loo_eur;rama_referencia;advertencia
+M0;media;57;0.0;3720;4329;Artes y Humanidades;"Exploratorio; un punto por campo U-Ranking; mapeo pendiente de validar; no implica causalidad"
+M1;nota;57;0.126;3594;4147;Artes y Humanidades;"Exploratorio; un punto por campo U-Ranking; mapeo pendiente de validar; no implica causalidad"
+M2;rama;57;0.388;2881;3678;Artes y Humanidades;"Exploratorio; un punto por campo U-Ranking; mapeo pendiente de validar; no implica causalidad"
+M3;nota + rama;57;0.494;2590;3413;Artes y Humanidades;"Exploratorio; un punto por campo U-Ranking; mapeo pendiente de validar; no implica causalidad"
