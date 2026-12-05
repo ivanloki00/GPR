@@ -1,4 +1,5 @@
 import csv
+import gzip
 import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -36,6 +37,9 @@ def build_payload():
     backtest = read_csv("prediccion_notas_2027_backtest.csv")
     careers_summary = read_csv("salidas_profesionales_eilu2019_resumen.csv")
     careers_long = read_csv("salidas_profesionales_eilu2019_largo.csv")
+    ai_groups = read_csv("exposicion_ia_grupos_cno11.csv")
+    ai_fields = read_csv("exposicion_ia_por_campo.csv")
+    ai_top = read_csv("exposicion_ia_ocupaciones_extremos.csv")
     salary_by_field = {
         row["campo_estudio"]: number(row["valor_eur_anual"])
         for row in salaries
@@ -136,6 +140,32 @@ def build_payload():
     return {
         "notes": note_rows,
         "careers": careers,
+        "aiExposure": {
+            "groups": [
+                {
+                    "group": row["grupo"],
+                    "occupations": int(row["n_ocupaciones"]),
+                    "mean": number(row["exposicion_media"]),
+                    "min": number(row["exposicion_min"]),
+                    "max": number(row["exposicion_max"]),
+                    "exposedShare": number(row["pct_ocupaciones_expuestas"]),
+                }
+                for row in ai_groups
+            ],
+            "fields": {
+                row["campo_uranking"]: {
+                    "index": number(row["exposicion_ia"]),
+                    "exposedShare": number(row["pct_empleo_en_ocupaciones_expuestas"]),
+                    "rank": int(row["ranking"]),
+                    "total": int(row["n_campos"]),
+                }
+                for row in ai_fields
+            },
+            "topOccupations": [
+                {"name": row["ocupacion_es"], "group": row["grupo"], "score": number(row["media_exposicion"])}
+                for row in ai_top
+            ],
+        },
         "forecast": {
             "method": chosen["metodo"],
             "sigma": number(chosen["rmse_2026"]),
@@ -226,6 +256,11 @@ def build_payload():
                 "url": "https://www.ciencia.gob.es/Ministerio/Estadisticas/SIIU/Afiliacion.html",
             },
             {
+                "name": "OIT · IA generativa",
+                "detail": "Exposición de 426 ocupaciones ISCO-08 · Working Paper 140 · 2025",
+                "url": "https://webapps.ilo.org/static/english/intserv/working-papers/wp140/index.html",
+            },
+            {
                 "name": "INE · EILU-2019",
                 "detail": "Empleo, ocupación, sector y sueldo por titulación · graduados 2013-14",
                 "url": "https://ine.es/jaxi/Tabla.htm?L=0&tpx=38217",
@@ -242,13 +277,18 @@ def build_payload():
 PAYLOAD = build_payload()
 
 
+PAYLOAD_JSON = json.dumps(PAYLOAD, ensure_ascii=False)
+# Los datos se incrustan en la página para no depender de una segunda petición
+# (algunos túneles o redes móviles bloquean o alteran /api/data).
+INLINE_DATA = "<script>window.__GPR_DATA__=" + PAYLOAD_JSON.replace("</", r"<\/") + ";</script>"
+
+
 class DashboardHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         path = urlparse(self.path).path
         if path == "/api/data":
-            body = json.dumps(PAYLOAD, ensure_ascii=False).encode("utf-8")
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json; charset=utf-8")
+            body = PAYLOAD_JSON.encode("utf-8")
+            content_type = "application/json; charset=utf-8"
         else:
             relative = "index.html" if path == "/" else path.lstrip("/")
             target = (STATIC / relative).resolve()
@@ -256,10 +296,19 @@ class DashboardHandler(BaseHTTPRequestHandler):
                 self.send_error(404)
                 return
             body = target.read_bytes()
-            content_type = "text/html; charset=utf-8" if target.suffix == ".html" else "text/css; charset=utf-8" if target.suffix == ".css" else "application/javascript; charset=utf-8"
-            self.send_response(200)
-            self.send_header("Content-Type", content_type)
+            content_type = {
+                ".html": "text/html; charset=utf-8",
+                ".css": "text/css; charset=utf-8",
+            }.get(target.suffix, "application/javascript; charset=utf-8")
+            if target.suffix == ".html":
+                body = body.decode("utf-8").replace("</head>", INLINE_DATA + "</head>", 1).encode("utf-8")
 
+        self.send_response(200)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Cache-Control", "no-store")
+        if "gzip" in self.headers.get("Accept-Encoding", ""):
+            body = gzip.compress(body)
+            self.send_header("Content-Encoding", "gzip")
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         self.wfile.write(body)
@@ -269,8 +318,28 @@ class DashboardHandler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    server = ThreadingHTTPServer(("127.0.0.1", 8000), DashboardHandler)
+    import sys
+
+    # `python app.py --red` lo abre a la red local (p. ej. para verlo en el móvil).
+    host = "0.0.0.0" if "--red" in sys.argv else "127.0.0.1"
+    server = ThreadingHTTPServer((host, 8000), DashboardHandler)
+    if host == "127.0.0.1":
+        # También en ::1 (IPv6 local): «localhost» puede resolverse por IPv6, p. ej. al
+        # reenviar el puerto desde VS Code. Sigue siendo accesible solo desde este equipo.
+        import socket
+        import threading
+
+        class IPv6Server(ThreadingHTTPServer):
+            address_family = socket.AF_INET6
+
+        try:
+            server6 = IPv6Server(("::1", 8000), DashboardHandler)
+            threading.Thread(target=server6.serve_forever, daemon=True).start()
+        except OSError:
+            pass
     print("Dashboard disponible en http://127.0.0.1:8000")
+    if host == "0.0.0.0":
+        print("Modo red local: abre http://<IP de este ordenador>:8000 desde otro dispositivo de la misma wifi")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

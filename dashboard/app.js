@@ -142,7 +142,38 @@ function careersHtml(field) {
     <div class="career-block"><h4>¿Cuánto cobran? (neto al mes)</h4>${distribution(d.sueldo, { order: SALARY_ORDER, labels: SALARY_SHORT, color: "#8e6bbf" })}</div>
     <div class="career-block"><h4>¿Qué formación pide su puesto?</h4>${distribution(d.nivel_formacion, { limit: 4, color: "#d99a2b" })}</div>
   </div>
+  ${aiStrip(field)}
   <div class="career-source">Fuente: INE, Encuesta de Inserción Laboral de Titulados Universitarios 2019 (graduados 2013-14, España). Titulación EILU: «${career.eiluTitle}»${career.equivalence === "AGRUPADA_EN_EILU" ? " (el INE la publica agrupada con otros estudios)" : ""}. Datos nacionales, no exclusivos de UPV/UV.</div>`;
+}
+
+function aiStrip(field) {
+  const ai = state.data.aiExposure.fields[field];
+  if (!ai) return "";
+  const level = ai.rank <= ai.total / 3 ? "alta" : ai.rank <= 2 * ai.total / 3 ? "media" : "baja";
+  return `<a class="ai-strip" href="#ia"><span>Exposición a la IA</span><strong>${ai.index.toFixed(2)}</strong><em><i data-w="${(ai.index - 0.3) / 0.2 * 100}%"></i></em><small>Exposición ${level} · puesto ${ai.rank} de ${ai.total} campos · ver apartado 08 ↓</small></a>`;
+}
+
+function renderAI() {
+  const ai = state.data.aiExposure;
+  const groups = [...ai.groups].sort((a, b) => b.mean - a.mean);
+  const gEl = document.querySelector("#ai-groups");
+  gEl.innerHTML = groups.map(g => `<div class="ai-row${g.mean < 0.3 ? " low" : ""}"><span title="${g.group}">${g.group}<small>${g.occupations} ocupaciones · ${g.exposedShare.toFixed(0)} % expuestas</small></span><em><i data-w="${g.mean / 0.6 * 100}%"></i></em><b>${g.mean.toFixed(2)}</b></div>`).join("");
+  document.querySelector("#ai-top").innerHTML = ai.topOccupations.slice(0, 8).map((o, i) => `<div class="ai-top"><i>${i + 1}</i><span>${o.name}<small>${o.group}</small></span><b>${o.score.toFixed(2)}</b></div>`).join("");
+  const prof = ai.groups.find(g => g.group.startsWith("Profesionales"));
+  if (prof) document.querySelector("#ai-range").textContent = `${prof.min.toFixed(2)} a ${prof.max.toFixed(2)}`;
+  const entries = Object.entries(ai.fields);
+  const fEl = document.querySelector("#ai-fields"), order = document.querySelector("#ai-order");
+  const min = Math.min(...entries.map(([, f]) => f.index)), max = Math.max(...entries.map(([, f]) => f.index));
+  const renderFields = () => {
+    const sorted = entries.sort((a, b) => order.value === "desc" ? b[1].index - a[1].index : a[1].index - b[1].index).slice(0, 12);
+    fEl.innerHTML = sorted.map(([field, f]) => `<div class="ai-row${order.value === "asc" ? " low" : ""}"><span title="${field}">${field}<small>puesto ${f.rank} de ${f.total}</small></span><em><i data-w="${15 + (f.index - min) / (max - min) * 85}%"></i></em><b>${f.index.toFixed(2)}</b></div>`).join("");
+    animateBars(fEl);
+  };
+  order.addEventListener("change", renderFields);
+  renderFields();
+  const section = document.querySelector("#ia");
+  const observer = new IntersectionObserver(entries => { if (entries.some(e => e.isIntersecting)) { animateBars(gEl); observer.disconnect(); } }, { threshold: 0.2 });
+  observer.observe(section);
 }
 
 function sparkline(row) {
@@ -337,7 +368,7 @@ function setupSimulator(model) {
 }
 
 async function init() {
-  state.data = await fetch("/api/data").then(response => response.json());
+  state.data = window.__GPR_DATA__ || await fetch("/api/data", { cache: "no-store" }).then(response => response.json());
   const notes = state.data.notes, salaries = state.data.salaries;
   const verified = notes.filter(row => row.status === "CONTRASTADO_SECUNDARIA");
   const references = notes.filter(row => row.averageType === "reference_unverified");
@@ -359,5 +390,6 @@ async function init() {
   updateExploration();
   updateModel();
   setupAccess();
+  renderAI();
 }
 init().catch(error => { document.querySelector("main").insertAdjacentHTML("afterbegin", `<p style="padding:20px;color:#b33">No se han podido cargar los datos: ${error.message}</p>`); });

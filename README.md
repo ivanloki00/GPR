@@ -115,3 +115,14 @@ Orden de regeneración:
 > salidas (`cruce_notas_*`, `correlaciones_notas_salarios_2024.csv`) usan
 > `mapeo_carreras_cno11_final.csv`, que asigna 31 grados al campo «Derecho». Esos
 > resultados no se usan. Se conservan por trazabilidad.
+
+## Exposición a la IA generativa (OIT 2025)
+
+`python scripts/preparar_exposicion_ia.py` usa la Tabla A1 del
+[OIT Working Paper 140](https://webapps.ilo.org/static/english/intserv/working-papers/wp140/index.html)
+(426 ocupaciones ISCO-08 con su puntuación media de automatización de tareas), extraída a
+`data/raw/oit_ia/`. Se agrega por gran grupo de ocupación (ISCO-08 a 1 dígito, equivalente a CNO-11)
+y se pondera con el reparto de ocupaciones de cada campo en la EILU-2019. Rango: 0,33 (Ciencias del mar)
+a 0,45 (Finanzas y contabilidad). La agregación por gran grupo oculta la variación interna (entre los
+profesionales va de 0,1 a 0,6). Es exposición potencial, no destrucción de empleo.
+Se ejecuta después de `preparar_salidas_profesionales.py`.

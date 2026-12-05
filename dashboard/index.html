@@ -19,6 +19,7 @@
       <a href="#acceso"><span>◎</span> ¿Dónde entro?</a>
       <a href="#modelo"><span>∿</span> Modelo simple</a>
       <a href="#metodo"><span>ⓘ</span> Método y fuentes</a>
+      <a href="#ia"><span>⚠</span> IA y empleo</a>
     </nav>
     <div class="sidebar-note"><strong>Demo de aula</strong><br>Datos revisados · 2026<br><span class="dot"></span> Solo lectura</div>
   </aside>
@@ -113,6 +114,21 @@
       <div class="section-heading"><div><p class="eyebrow">07 · trazabilidad</p><h2>Fuentes y método</h2><p class="section-copy">Aquí explicamos de dónde salen los datos y qué significan.</p></div></div>
       <div id="sources" class="source-grid"></div>
       <article class="card methodology"><div><span class="badge verified">CONTRASTADO</span><h3>Notas contrastadas</h3><p>Notas cotejadas con una fuente secundaria (última adjudicación). El cruce con cotizaciones usa la nota 2024 del CSV original por campus, aún sin verificación oficial.</p></div><div><span class="badge neutral">INDICADOR</span><h3>Base de cotización</h3><p>Es una media anual de afiliados cuatro años después de graduarse. No es el sueldo neto.</p></div><div><span class="badge warning">PRECAUCIÓN</span><h3>Comparación por campo</h3><p>Relacionamos grados con campos U-Ranking por nombre o sinónimo; dobles grados y casos dudosos quedan fuera. Varios grados pueden compartir campo, por eso el análisis usa un punto por campo.</p></div></article>
+    </section>
+    <section class="section ai-section" id="ia">
+      <div class="section-heading"><div><p class="eyebrow">08 · inteligencia artificial</p><h2>¿Cómo afectará la IA a estas salidas?</h2><p class="section-copy">Cruzamos el índice de exposición a la IA generativa de la OIT con «¿En qué trabajan?» de cada grado.</p></div><span class="badge ai-badge">Exposición potencial</span></div>
+      <div class="ai-stats">
+        <a class="ai-stat" href="https://www.ilo.org/publications/generative-ai-and-jobs-2025-update" target="_blank" rel="noreferrer"><strong>1 de cada 4</strong><span>empleos en el mundo están en ocupaciones con alguna exposición a la IA generativa; el 3,3 % en el nivel más alto.</span><small>OIT · Generative AI and Jobs, 2025 ↗</small></a>
+        <a class="ai-stat" href="https://www.funcas.es/wp-content/uploads/2026/04/Inteligencia-artificial-y-mercado-de-trabajo-en-Espana.pdf" target="_blank" rel="noreferrer"><strong>1,7–2,3 M</strong><span>puestos que la IA podría destruir en España entre 2025 y 2035 (destrucción bruta, antes del empleo nuevo que genere).</span><small>Funcas · IA y mercado de trabajo en España, 2026 ↗</small></a>
+        <a class="ai-stat" href="https://www.funcas.es/wp-content/uploads/2026/04/NOTAPRENSA-5.pdf" target="_blank" rel="noreferrer"><strong>5,9 %</strong><span>riesgo real de automatización del empleo en España, frente al 12 % de media de la OCDE.</span><small>Funcas · nota de prensa ↗</small></a>
+      </div>
+      <div class="grid-two">
+        <article class="card ai-card"><div class="card-title"><div><h3>Exposición por tipo de ocupación</h3><p>Media de la puntuación de automatización de tareas (0–1) de las ocupaciones de cada grupo.</p></div></div><div id="ai-groups"></div></article>
+        <article class="card ai-card"><div class="card-title"><div><h3>Las ocupaciones más expuestas</h3><p>Gradiente 4 de la OIT: tareas muy automatizables y poco variadas.</p></div></div><div id="ai-top"></div></article>
+      </div>
+      <article class="card ai-card ai-fields-card"><div class="card-title"><div><h3>¿Qué estudios están más expuestos?</h3><p>Exposición de cada campo según en qué ocupaciones trabajan sus titulados (EILU-2019).</p></div><label class="select-label">Mostrar <select id="ai-order"><option value="desc">Más expuestos</option><option value="asc">Menos expuestos</option></select></label></div><div id="ai-fields"></div>
+        <div class="chart-footnote ai-note">Exposición ≠ destrucción: según la OIT, lo más probable es que estos empleos se transformen, no que desaparezcan. El índice de cada campo solo refleja en qué grandes grupos de ocupación trabajan sus titulados; dentro de un grupo la exposición varía mucho (entre los profesionales, de <span id="ai-range"></span>).</div>
+      </article>
     </section>
     <footer><span>GPR · Notas de corte y salarios en Valencia</span><span>Demo local para presentación</span></footer>
   </main>
