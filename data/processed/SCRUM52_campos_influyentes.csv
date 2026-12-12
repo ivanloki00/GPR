@@ -1,0 +1,7 @@
+﻿campo_uranking_candidato;rama;nota_media_2024;n_filas;grados;cotizacion_2024;prediccion_loo_m3;residuo_loo_m3;cotizacion_ajustada_m3;residuo_ols_eur;residuo_ols_estandarizado;leverage;distancia_cook;prediccion_loo_m3_eur;residuo_loo_eur;error_absoluto_loo_eur;error_porcentual_loo
+Medicina;Ciencias de la Salud;13.3800;1;Medicina;44153.0000;31784.0000;12369.0000;33201.8419;10951.1581;3.6404;0.1147;0.2860;31784.0000;12369.0000;12369.0000;28.0140
+Traducción e interpretación;Artes y Humanidades;12.1000;1;Traducción y Mediación Interlingüística (Inglés);27665.0000;33911.0000;-6246.0000;32346.7933;-4681.7933;-1.6913;0.2504;0.1592;33911.0000;-6246.0000;6246.0000;-22.5773
+Matemáticas;Ciencias;12.5800;1;Matemáticas;36140.0000;29672.0000;6468.0000;30679.0221;5460.9779;1.8589;0.1556;0.1062;29672.0000;6468.0000;6468.0000;17.8971
+Bioquímica;Ciencias de la Salud;13.0500;1;Bioquímica y Ciencias Biomédicas;27027.0000;33631.0000;-6604.0000;32912.6473;-5885.6473;-1.9500;0.1087;0.0773;33631.0000;-6604.0000;6604.0000;-24.4348
+Lenguas y dialectos españoles;Artes y Humanidades;7.2000;1;Filología Hispánica;32746.0000;27228.0000;5518.0000;28052.6911;4693.3089;1.5917;0.1494;0.0742;27228.0000;5518.0000;5518.0000;16.8509
+Ciencias ambientales;Ciencias;8.1000;1;Ciencias Ambientales;27029.0000;26679.0000;350.0000;26752.9858;276.0142;0.0972;0.2109;0.0004;26679.0000;350.0000;350.0000;1.2949

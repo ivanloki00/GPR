@@ -1,0 +1,52 @@
+﻿universidad;grado_catalogo;campus_catalogo;titulacion_upv;centro_upv;estado
+UPV;Administración y Dirección de Empresas (ADE);Alcoy;Grado en Administración y Dirección de Empresas;EPSA;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Administración y Dirección de Empresas (ADE);Vera;Grado en Administración y Dirección de Empresas;FADE;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Arquitectura Técnica;Vera;Grado en Arquitectura Técnica;;COINCIDENCIA_NOMINAL
+UPV;Bellas Artes;Vera;Grado en Bellas Artes;;COINCIDENCIA_NOMINAL
+UPV;Biotecnología;Vera;Grado en Biotecnología;;COINCIDENCIA_NOMINAL
+UPV;Ciencia de Datos;Vera;Grado en Ciencia de Datos;;COINCIDENCIA_NOMINAL
+UPV;Ciencias Ambientales;Gandia;Grado en Ciencias Ambientales;;COINCIDENCIA_NOMINAL
+UPV;Comunicación Audiovisual;Gandia;Grado en Comunicación Audiovisual;;COINCIDENCIA_NOMINAL
+UPV;Conservación y Restauración de Bienes Culturales;Vera;Grado en Conservación y Restauración de Bienes Culturales;;COINCIDENCIA_NOMINAL
+UPV;Diseño y Tecnologías Creativas;Vera;Grado en Diseño y Tecnologías Creativas;;COINCIDENCIA_NOMINAL
+UPV;Doble Grado ADE + Ciencia y Tecnología de los Alimentos;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado ADE + Ingeniería Informática;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado ADE + Telecomunicación;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado ADE + Turismo;Alcoy;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado ADE + Turismo;Gandia;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado Biotecnología + Ing. Agroalimentaria;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado Ciencia de Datos + Organización Industrial;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado Física + Matemáticas;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado Ing. Agroalimentaria + Tecnología de Alimentos;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado Ing. Forestal + Ciencias Ambientales;Gandia;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado Ingeniería Informática + Matemáticas;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado Matemáticas e Informática;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado Telecomunicación + Com. Audiovisual;Gandia;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Doble Grado Telecomunicación + Matemáticas;Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Fundamentos de la Arquitectura;Vera;Grado en Fundamentos de la Arquitectura;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería Aeroespacial;Vera;Grado en Ingeniería Aeroespacial;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería Agroalimentaria y del Medio Rural;Vera;Grado en Ingeniería Agroalimentaria y del Medio Rural;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería Biomédica;Vera;Grado en Ingeniería Biomédica;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería Civil;Vera;Grado en Ingeniería Civil;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería Electrónica Industrial y Automática;Vera;Grado en Ingeniería Electrónica Industrial y Automática;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería Eléctrica;Alcoy;Grado en Ingeniería Eléctrica;EPSA;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería Eléctrica;Vera;Grado en Ingeniería Eléctrica;ETSID;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería Forestal y del Medio Natural;Gandia;Grado en Ingeniería Forestal y del Medio Natural;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería Física;Vera;;;SIN_COINCIDENCIA_NOMINAL
+UPV;Ingeniería Informática;Alcoy;Grado en Ingeniería Informática;EPSA;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería Informática;Vera;Grado en Ingeniería Informática;ETSINF;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería Mecánica;Alcoy;Grado en Ingeniería Mecánica;EPSA;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería Mecánica;Vera;Grado en Ingeniería Mecánica;ETSID;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería Química;Alcoy;Grado en Ingeniería Química;EPSA;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería Química;Vera;Grado en Ingeniería Química;ETSII;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería de Obras Públicas;Vera;Grado en Ingeniería de Obras Públicas;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería de Organización Industrial;Vera;Grado en Ingeniería de Organización Industrial;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería de Sistemas de Telecomunicación Sonido e Imagen;Gandia;Grado en Ingeniería de Sistemas de Telecomunicación, Sonido e Imagen;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería de Tecnologías y Servicios de Telecomunicación;Vera;Grado en Ingeniería de Tecnologías y Servicios de Telecomunicación;;COINCIDENCIA_NOMINAL
+UPV;Ingeniería en Diseño Industrial y Desarrollo de Productos;Alcoy;Grado en Ingeniería en Diseño Industrial y Desarrollo de Productos;EPSA;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería en Diseño Industrial y Desarrollo de Productos;Vera;Grado en Ingeniería en Diseño Industrial y Desarrollo de Productos;ETSID;DESGLOSE_CENTRO_CONFIRMADO
+UPV;Ingeniería en Geomática y Topografía;Vera;;;SIN_COINCIDENCIA_NOMINAL
+UPV;Ingeniería en Tecnologías Industriales;Vera;Grado en Ingeniería en Tecnologías Industriales;;COINCIDENCIA_NOMINAL
+UPV;PARS Ingeniería Aeronáutica (Aeroespacial);Vera;;;ITINERARIO_SIN_EQUIVALENCIA_DIRECTA
+UPV;Tecnologías Interactivas;Gandia;Grado en Tecnologías Interactivas;;COINCIDENCIA_NOMINAL
+UPV;Turismo;Gandia;Grado en Turismo;;COINCIDENCIA_NOMINAL

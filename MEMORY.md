@@ -1,6 +1,6 @@
 # MEMORY.md — Contexto compartido del proyecto GPR
 
-> **Última actualización:** 7 de noviembre de 2026.  
+> **Última actualización:** 12 de diciembre de 2026.  
 > **Para quién:** cualquier miembro del equipo y cualquier IA (Claude, ChatGPT, etc.) que vaya a ayudar con el proyecto.  
 > **Importante:** este documento recoge el contexto y las decisiones conocidas, pero **el estado actual de los archivos se comprueba en GitHub y el de las tareas en Jira**. No asumir que una PR se ha fusionado ni que una tarea está terminada solo por leer esta memoria.
 
@@ -264,3 +264,50 @@ Se mantiene el objetivo de estudiar la asociación entre dificultad de acceso e 
 ---
 
 **Enlaces principales para empezar:** [Repositorio](https://github.com/ivanloki00/GPR) · [PR #2: datos](https://github.com/ivanloki00/GPR/pull/2) · [Jira SCRUM](https://4tocddgpr.atlassian.net/jira/software/projects/SCRUM) · [U-Ranking](https://www.u-ranking.es/insercion-SUE) · [INE 28191](https://www.ine.es/jaxiT3/Tabla.htm?t=28191).
+
+
+## 11. Actualización Sprint 2 — 12 de diciembre de 2026
+
+### Trabajo de José Miguel
+
+- **SCRUM-47 — Done:** variable objetivo definida como base media anual de cotización U-Ranking/SIIU 2024 por campo, España, cohorte 2019–2020. No es salario junior ni salario valenciano. La unidad de modelo es el campo de estudio.
+- **SCRUM-52 — análisis ejecutado y documentado:** `scripts/scrum52_residuos.py` trabaja sobre los 57 campos del modelo M3 ya preparado por el equipo. Resultados reproducidos: R² ajuste 0,494; R² LOO 0,356; RMSE LOO 3.413 €/año; MAE LOO 2.590 €/año; Shapiro p=0,113; Breusch–Pagan p=0,0098; cinco campos superan Cook >4/n. Los casos se señalan, no se eliminan. La normalidad no queda demostrada y hay indicio de heterocedasticidad.
+- **SCRUM-65 — integración reproducible preparada:** `scripts/scrum65_integrar_fuentes.py` genera un dataset de 109 filas únicas universidad-grado-campus, con notas, estados de mapeo, U-Ranking 2024, EILU-2019 y la fuente UPV T3 de SCRUM-64. La fuente original se conserva en `data/raw/upv_empleo_t3_2026/`.
+
+### Tratamiento de la fuente UPV T3 (SCRUM-64)
+
+El adjunto `SCRUM-64_Insercion_UPV_Lianghao.zip` corresponde a egresados UPV 2021–2022 encuestados en 2026. Aporta empleo entre respondientes y adecuación del puesto a los estudios (0–10), no salarios.
+
+- 12 registros tienen desglose de centro y campus identificado; estos sí se integran en el dataset principal.
+- 22 coincidencias nominales tienen datos candidatos, pero el informe de SCRUM-64 exige confirmar título y campus antes de integrarlos. Se conservan solo en `data/processed/SCRUM65_upv_t3_control_coincidencias.csv`.
+- 15 dobles grados/itinerarios no tienen equivalencia directa y 2 títulos no tienen coincidencia nominal; se dejan sin indicador.
+- El informe T3 no aporta tiempo hasta el primer empleo por titulación; el campo queda vacío.
+- El total de 1.067 respuestas se refiere a los 33 títulos con datos en la tabla agregada por titulación. Las 12 fichas de centro son desgloses de seis de esos títulos; no se deben sumar como respuestas adicionales al total.
+- Hay un registro candidato con menos de cinco respuestas, marcado para cautela.
+
+### Archivos Sprint 2 de José Miguel
+
+- `scripts/scrum52_residuos.py`
+- `scripts/scrum65_integrar_fuentes.py`
+- `scripts/validar_sprint2_josemiguel.py`
+- `data/processed/SCRUM52_*.csv`
+- `data/processed/SCRUM65_*.csv`
+- `docs/entregables/SCRUM47_variable_objetivo.md`
+- `docs/entregables/SCRUM52_analisis_residuos.md`
+- `docs/entregables/SCRUM65_integracion_fuentes.md`
+- `docs/entregables/LEER_SPRINT2_JOSE_MIGUEL.md`
+- `docs/figuras/SCRUM52_*.png`
+
+Reproducción desde la raíz: `python scripts/validar_sprint2_josemiguel.py`.
+
+### Decisión sobre la memoria técnica
+
+El equipo ha decidido que no hay que entregar memoria técnica. SCRUM-56, SCRUM-57 y SCRUM-58 se han sacado del Sprint 2 y devuelto al backlog, renombradas como descartadas para conservar historial y adjuntos. La épica SCRUM-10 y la tarea de presentación final SCRUM-70 se han ajustado para no exigir una memoria.
+
+### Estado y cautelas
+
+- No afirmar que las 22 coincidencias nominales de UPV T3 estén confirmadas; revisar el CSV de auditoría.
+- No mezclar los indicadores UPV T3 (cohorte 2021–2022, encuesta 2026), EILU-2019 y U-Ranking 2024 como si fueran la misma población o una única medida salarial.
+- No considerar sinónimos de grado–campo U-Ranking como aprobados automáticamente.
+- SCRUM-71 fue eliminada por decisión del equipo; no recrearla automáticamente.
+- La rama local `feature/sprint2-josemiguel` estaba idéntica a `main` en la captura del 12/12. Para publicar esta entrega, extraer el ZIP de los cambios en la raíz de la copia local mientras esa rama está activa, ejecutar el validador, hacer commit y push; después abrir PR hacia `main`.

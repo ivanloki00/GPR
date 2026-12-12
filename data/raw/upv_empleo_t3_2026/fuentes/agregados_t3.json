@@ -1,0 +1,483 @@
+{
+  "url_powerbi": "https://app.powerbi.com/view?r=eyJrIjoiZDAxMjJkYmYtMDVlNS00NDBmLTk4MGYtMGZmODZmMzcxODQxIiwidCI6ImJlNDY1NWRmLWFjNzMtNDAxZi1hN2FlLTE5OGMzYjcyZDBjNiIsImMiOjh9",
+  "grados": [
+    {
+      "title": "Grado en Administración y Dirección de Empresas",
+      "n": 73,
+      "counts": {
+        "Empleado": 64,
+        "Estudiando y trabajando": 5,
+        "Desempleado": 4
+      },
+      "fit": 7.0616858237547895
+    },
+    {
+      "title": "Grado en Arquitectura",
+      "n": 2,
+      "counts": {
+        "Empleado": 2
+      },
+      "fit": 7
+    },
+    {
+      "title": "Grado en Arquitectura Técnica",
+      "n": 13,
+      "counts": {
+        "Empleado": 12,
+        "Desempleado": 1
+      },
+      "fit": 9.13533834586466
+    },
+    {
+      "title": "Grado en Bellas Artes",
+      "n": 77,
+      "counts": {
+        "Empleado": 42,
+        "Desempleado": 19,
+        "Estudiando y trabajando": 10,
+        "Estudiando": 6
+      },
+      "fit": 5.468556381660471
+    },
+    {
+      "title": "Grado en Biotecnología",
+      "n": 36,
+      "counts": {
+        "Empleado": 30,
+        "Estudiando y trabajando": 4,
+        "Desempleado": 2
+      },
+      "fit": 7.430797101449276
+    },
+    {
+      "title": "Grado en Ciencia de Datos",
+      "n": 15,
+      "counts": {
+        "Empleado": 14,
+        "Desempleado": 1
+      },
+      "fit": 7.657342657342658
+    },
+    {
+      "title": "Grado en Ciencia y Tecnología de los Alimentos",
+      "n": 16,
+      "counts": {
+        "Empleado": 14,
+        "Estudiando": 1,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 5.710884353741497
+    },
+    {
+      "title": "Grado en Ciencias Ambientales",
+      "n": 11,
+      "counts": {
+        "Empleado": 10,
+        "Desempleado": 1
+      },
+      "fit": 5.034722222222222
+    },
+    {
+      "title": "Grado en Comunicación Audiovisual",
+      "n": 20,
+      "counts": {
+        "Empleado": 15,
+        "Desempleado": 3,
+        "Estudiando": 1,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 6.216931216931217
+    },
+    {
+      "title": "Grado en Conservación y Restauración de Bienes Culturales",
+      "n": 25,
+      "counts": {
+        "Empleado": 12,
+        "Desempleado": 8,
+        "Estudiando y trabajando": 3,
+        "Estudiando": 2
+      },
+      "fit": 3.5816498316498313
+    },
+    {
+      "title": "Grado en Diseño Arquitectónico de Interiores",
+      "n": 0,
+      "counts": {},
+      "fit": null
+    },
+    {
+      "title": "Grado en Diseño y Tecnologías Creativas",
+      "n": 41,
+      "counts": {
+        "Empleado": 32,
+        "Desempleado": 5,
+        "Estudiando": 2,
+        "Estudiando y trabajando": 2
+      },
+      "fit": 9.52079107505071
+    },
+    {
+      "title": "Grado en Fundamentos de la Arquitectura",
+      "n": 57,
+      "counts": {
+        "Empleado": 50,
+        "Estudiando y trabajando": 4,
+        "Desempleado": 3
+      },
+      "fit": 8.48445991215663
+    },
+    {
+      "title": "Grado en Gestión y Administración Pública",
+      "n": 15,
+      "counts": {
+        "Empleado": 10,
+        "Desempleado": 3,
+        "Estudiando y trabajando": 2
+      },
+      "fit": 5.1
+    },
+    {
+      "title": "Grado en Ingeniería Aeroespacial",
+      "n": 38,
+      "counts": {
+        "Empleado": 37,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 7.5
+    },
+    {
+      "title": "Grado en Ingeniería Agroalimentaria y del Medio Rural",
+      "n": 14,
+      "counts": {
+        "Empleado": 13,
+        "Desempleado": 1
+      },
+      "fit": 6.5509259259259265
+    },
+    {
+      "title": "Grado en Ingeniería Biomédica",
+      "n": 25,
+      "counts": {
+        "Empleado": 23,
+        "Desempleado": 1,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 8.35304054054054
+    },
+    {
+      "title": "Grado en Ingeniería Civil",
+      "n": 14,
+      "counts": {
+        "Empleado": 10,
+        "Estudiando y trabajando": 3,
+        "Estudiando": 1
+      },
+      "fit": 9.282670454545453
+    },
+    {
+      "title": "Grado en Ingeniería de la Energía",
+      "n": 16,
+      "counts": {
+        "Empleado": 14,
+        "Estudiando": 1,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 7.545351473922903
+    },
+    {
+      "title": "Grado en Ingeniería de Obras Públicas",
+      "n": 10,
+      "counts": {
+        "Empleado": 9,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 8.978365384615383
+    },
+    {
+      "title": "Grado en Ingeniería de Organización Industrial",
+      "n": 30,
+      "counts": {
+        "Empleado": 29,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 7.391756360078277
+    },
+    {
+      "title": "Grado en Ingeniería de Sistemas de Telecomunicación, Sonido e Imagen",
+      "n": 5,
+      "counts": {
+        "Empleado": 3,
+        "Desempleado": 1,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 4.761904761904762
+    },
+    {
+      "title": "Grado en Ingeniería de Tecnologías y Servicios de Telecomunicación",
+      "n": 35,
+      "counts": {
+        "Empleado": 27,
+        "Estudiando y trabajando": 6,
+        "Desempleado": 2
+      },
+      "fit": 6.813725490196077
+    },
+    {
+      "title": "Grado en Ingeniería Eléctrica",
+      "n": 22,
+      "counts": {
+        "Empleado": 20,
+        "Estudiando y trabajando": 2
+      },
+      "fit": 8.515037593984962
+    },
+    {
+      "title": "Grado en Ingeniería Electrónica Industrial y Automática",
+      "n": 54,
+      "counts": {
+        "Empleado": 45,
+        "Estudiando y trabajando": 9
+      },
+      "fit": 6.250162422037422
+    },
+    {
+      "title": "Grado en Ingeniería en Diseño Industrial y Desarrollo de Productos",
+      "n": 58,
+      "counts": {
+        "Empleado": 48,
+        "Desempleado": 4,
+        "Estudiando y trabajando": 4,
+        "Estudiando": 2
+      },
+      "fit": 6.095307515948964
+    },
+    {
+      "title": "Grado en Ingeniería en Tecnologías Industriales",
+      "n": 87,
+      "counts": {
+        "Empleado": 72,
+        "Estudiando y trabajando": 8,
+        "Desempleado": 4,
+        "Estudiando": 2,
+        "Prácticas en empresa": 1
+      },
+      "fit": 6.906470927716059
+    },
+    {
+      "title": "Grado en Ingeniería Forestal y del Medio Natural",
+      "n": 6,
+      "counts": {
+        "Empleado": 5,
+        "Estudiando": 1
+      },
+      "fit": 5.818181818181818
+    },
+    {
+      "title": "Grado en Ingeniería Geomática y Topografía",
+      "n": 11,
+      "counts": {
+        "Empleado": 11
+      },
+      "fit": 8.344444444444445
+    },
+    {
+      "title": "Grado en Ingeniería Informática",
+      "n": 108,
+      "counts": {
+        "Empleado": 97,
+        "Desempleado": 5,
+        "Estudiando y trabajando": 4,
+        "Estudiando": 2
+      },
+      "fit": 8.737781114234602
+    },
+    {
+      "title": "Grado en Ingeniería Mecánica",
+      "n": 92,
+      "counts": {
+        "Empleado": 82,
+        "Estudiando y trabajando": 8,
+        "Estudiando": 2
+      },
+      "fit": 6.977862008349813
+    },
+    {
+      "title": "Grado en Ingeniería Química",
+      "n": 28,
+      "counts": {
+        "Empleado": 22,
+        "Estudiando y trabajando": 4,
+        "Estudiando": 2
+      },
+      "fit": 6.441155743481325
+    },
+    {
+      "title": "Grado en Tecnología Digital y Multimedia",
+      "n": 0,
+      "counts": {},
+      "fit": null
+    },
+    {
+      "title": "Grado en Tecnologías Interactivas",
+      "n": 4,
+      "counts": {
+        "Empleado": 2,
+        "Desempleado": 1,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 10
+    },
+    {
+      "title": "Grado en Turismo",
+      "n": 9,
+      "counts": {
+        "Empleado": 7,
+        "Desempleado": 1,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 5.75
+    }
+  ],
+  "centros": [
+    {
+      "title": "Grado en Administración y Dirección de Empresas",
+      "center": "EPSA",
+      "campus": "Alcoy",
+      "n": 17,
+      "counts": {
+        "Empleado": 15,
+        "Desempleado": 1,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 7.037878787878787
+    },
+    {
+      "title": "Grado en Administración y Dirección de Empresas",
+      "center": "FADE",
+      "campus": "Vera",
+      "n": 56,
+      "counts": {
+        "Empleado": 49,
+        "Estudiando y trabajando": 4,
+        "Desempleado": 3
+      },
+      "fit": 7.075447570332481
+    },
+    {
+      "title": "Grado en Ingeniería Eléctrica",
+      "center": "EPSA",
+      "campus": "Alcoy",
+      "n": 6,
+      "counts": {
+        "Empleado": 6
+      },
+      "fit": 7.023809523809523
+    },
+    {
+      "title": "Grado en Ingeniería Eléctrica",
+      "center": "ETSID",
+      "campus": "Vera",
+      "n": 16,
+      "counts": {
+        "Empleado": 14,
+        "Estudiando y trabajando": 2
+      },
+      "fit": 8.966836734693878
+    },
+    {
+      "title": "Grado en Ingeniería Informática",
+      "center": "EPSA",
+      "campus": "Alcoy",
+      "n": 15,
+      "counts": {
+        "Empleado": 13,
+        "Desempleado": 2
+      },
+      "fit": 6.571146245059288
+    },
+    {
+      "title": "Grado en Ingeniería Informática",
+      "center": "ETSINF",
+      "campus": "Vera",
+      "n": 93,
+      "counts": {
+        "Empleado": 84,
+        "Estudiando y trabajando": 4,
+        "Desempleado": 3,
+        "Estudiando": 2
+      },
+      "fit": 8.847641509433963
+    },
+    {
+      "title": "Grado en Ingeniería Mecánica",
+      "center": "EPSA",
+      "campus": "Alcoy",
+      "n": 30,
+      "counts": {
+        "Empleado": 28,
+        "Estudiando": 1,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 7.593085106382978
+    },
+    {
+      "title": "Grado en Ingeniería Mecánica",
+      "center": "ETSID",
+      "campus": "Vera",
+      "n": 62,
+      "counts": {
+        "Empleado": 54,
+        "Estudiando y trabajando": 7,
+        "Estudiando": 1
+      },
+      "fit": 6.686505159174532
+    },
+    {
+      "title": "Grado en Ingeniería Química",
+      "center": "EPSA",
+      "campus": "Alcoy",
+      "n": 8,
+      "counts": {
+        "Empleado": 6,
+        "Estudiando y trabajando": 2
+      },
+      "fit": 4.935064935064935
+    },
+    {
+      "title": "Grado en Ingeniería Química",
+      "center": "ETSII",
+      "campus": "Vera",
+      "n": 20,
+      "counts": {
+        "Empleado": 16,
+        "Estudiando": 2,
+        "Estudiando y trabajando": 2
+      },
+      "fit": 6.552734375
+    },
+    {
+      "title": "Grado en Ingeniería en Diseño Industrial y Desarrollo de Productos",
+      "center": "EPSA",
+      "campus": "Alcoy",
+      "n": 12,
+      "counts": {
+        "Empleado": 11,
+        "Estudiando y trabajando": 1
+      },
+      "fit": 5.9190476190476184
+    },
+    {
+      "title": "Grado en Ingeniería en Diseño Industrial y Desarrollo de Productos",
+      "center": "ETSID",
+      "campus": "Vera",
+      "n": 46,
+      "counts": {
+        "Empleado": 37,
+        "Desempleado": 4,
+        "Estudiando y trabajando": 3,
+        "Estudiando": 2
+      },
+      "fit": 6.140203334080885
+    }
+  ]
+}
