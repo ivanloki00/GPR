@@ -126,3 +126,25 @@ y se pondera con el reparto de ocupaciones de cada campo en la EILU-2019. Rango:
 a 0,45 (Finanzas y contabilidad). La agregación por gran grupo oculta la variación interna (entre los
 profesionales va de 0,1 a 0,6). Es exposición potencial, no destrucción de empleo.
 Se ejecuta después de `preparar_salidas_profesionales.py`.
+
+
+## Sprint 2 · Diagnóstico e integración de inserción laboral (12/12/2026)
+
+Para reproducir las tareas SCRUM-52 y SCRUM-65 de José Miguel, ejecutar desde la raíz:
+
+```bash
+python scripts/validar_sprint2_josemiguel.py
+```
+
+El validador ejecuta:
+- `scripts/scrum52_residuos.py`: diagnósticos de residuos OLS y leave-one-out del modelo M3, usando los 57 campos ya preparados en `modelo_cotizacion_2024_campos.csv`.
+- `scripts/scrum65_integrar_fuentes.py`: dataset de 109 filas universidad-grado-campus con U-Ranking 2024, INE EILU-2019 y la fuente UPV T3 adjunta a SCRUM-64.
+
+La fuente T3 original se conserva en `data/raw/upv_empleo_t3_2026/`. Corresponde a egresados UPV 2021–2022 encuestados en 2026:
+- 12 fichas con centro/campus identificado se integran en el dataset principal.
+- 22 coincidencias nominales se conservan solo en `SCRUM65_upv_t3_control_coincidencias.csv` hasta confirmar título y campus.
+- 15 dobles grados/itinerarios y 2 títulos sin coincidencia nominal permanecen sin indicador.
+
+Los indicadores T3 son tasas entre respondientes y adecuación 0–10; no son salarios. El tiempo al primer empleo no está disponible por titulación y se mantiene vacío. Los estados de equivalencia U-Ranking siguen visibles; los candidatos no se consideran aprobados automáticamente.
+
+Informe detallado: `docs/entregables/SCRUM65_integracion_fuentes.md`. Guía del responsable: `docs/entregables/LEER_SPRINT2_JOSE_MIGUEL.md`.

@@ -1,0 +1,6 @@
+﻿fuente;territorio;tipo_informacion;limitacion_comparabilidad;decision
+COIICV industrial (2023);Comunitat Valenciana;Rangos junior (<3 años) por puesto;No explicita bruto/neto ni periodicidad en la tabla consultada.;"Contexto cualitativo; no convertir rango en salario anual ni asignarlo a un grado."
+Observatorio de la Ingeniería de España (2022);España;Promedio global del sector;No es un salario junior por grado en Valencia.;"Contexto general; no usar como variable por titulación."
+COIICV informática (2012);No usar para ventana 2018–2024;Estudio antiguo;Fuera del periodo temporal definido para la comparación.;Descartado de la matriz principal.
+COIT/AEIT/IDC (2017);España;Mapa/estudio sectorial;Fuera del periodo 2018–2024.;Contexto histórico, no integrar como salario actual.
+COGITI (2023);España;Barómetro laboral;No aporta la variable salarial junior requerida.;"Contexto laboral; no imputar salario."

@@ -1,0 +1,19 @@
+﻿indicador;valor;interpretacion
+n_campos;57.000000;Un registro por campo de estudio.
+n_parametros;6.000000;Intercepto, nota y variables indicadoras de rama.
+r2_ajuste;0.494466;"Ajuste dentro de la muestra; no es rendimiento de prueba."
+rmse_ols_eur;3024.181777;Error dentro de la muestra.
+mae_ols_eur;2308.286274;Error absoluto dentro de la muestra.
+shapiro_w;0.966322;Estadístico de normalidad de residuos OLS.
+shapiro_p;0.112872;"p<0,05 sería evidencia contra normalidad; no prueba normalidad."
+breusch_pagan_lm;15.145119;"Test de varianza constante; aproximación chi-cuadrado."
+breusch_pagan_df;5.000000;Grados de libertad del test de Breusch-Pagan.
+breusch_pagan_p;0.009760;p<0,05 sugiere heterocedasticidad.
+loo_r2;0.356066;R² calculado con predicciones leave-one-out.
+loo_rmse_eur;3413.134347;RMSE fuera de muestra, leave-one-out.
+loo_mae_eur;2589.929825;MAE fuera de muestra, leave-one-out.
+umbral_cook_4_n;0.070175;"Regla orientativa para señalar influencia; no elimina datos."
+n_cook_superior_umbral;5.000000;Casos señalados por distancia de Cook.
+umbral_leverage_2p_n;0.210526;Regla orientativa para leverage.
+n_leverage_superior_umbral;2.000000;Casos con leverage alto.
+n_residuo_estandarizado_abs_mayor_2;1.000000;Casos con residuo estandarizado >2 en valor absoluto.

@@ -1,0 +1,19 @@
+{
+  "fuente": "https://www.upv.es/contenidos/sieobs/datos-hoy/",
+  "catalogo_commit": "c3759b3ae184428086a5fb216f3022b68913007f",
+  "catalogo_git_blob": "b4da20601b760bb796dae0620a55f58ff38ff176",
+  "catalogo_sha256": "c5db53fea4d04bb49db687619a96a10c38d325a4fb19687a55c0788fcc3a0972",
+  "titulos_en_selector": 35,
+  "titulos_con_respuestas": 33,
+  "titulos_con_adecuacion": 33,
+  "respuestas_validas_situacion": 1067,
+  "fichas_centro_extraidas": 12,
+  "grados_desglosados_por_centro": 6,
+  "fichas_upv_en_catalogo": 51,
+  "revision_catalogo": {
+    "DESGLOSE_CENTRO_CONFIRMADO": 12,
+    "COINCIDENCIA_NOMINAL": 22,
+    "ITINERARIO_SIN_EQUIVALENCIA_DIRECTA": 15,
+    "SIN_COINCIDENCIA_NOMINAL": 2
+  }
+}
